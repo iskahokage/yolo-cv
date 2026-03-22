@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Keys']
+
+roboflow:
+  workspace: main-m4puh
+  project: keys-wd8b7
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/main-m4puh/keys-wd8b7/dataset/1

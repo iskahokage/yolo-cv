@@ -1,0 +1,7 @@
+.idea
+.venv
+test
+train
+valid
+runs
+yolov8n.pt
